@@ -5,20 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buku Tamu | LBH IKA UII Jawa Barat</title>
 <meta name="robots" content="noindex">
+<meta property="og:title" content="Buku Tamu LBH IKA UII Jawa Barat">
+<meta property="og:description" content="Pencatatan kunjungan tamu sekretariat LBH IKA UII Jawa Barat, Jl. Karapitan No. 108C, Bandung.">
+<meta property="og:image" content="https://lbhikauiijabar.github.io/aset/og-lbh-1200x630.png">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="/aset/ikon.png">
 <link rel="stylesheet" href="/aset/gaya.css">
 </head>
 <body>
 <header class="kop">
-  <a href="/"><img src="/aset/logo.png" width="660" height="198" alt="LBH IKA UII Jawa Barat, ke halaman depan"></a>
+  <div class="kop-dalam">
+    <a class="kop-logo" href="/"><img src="/aset/logo.png" width="660" height="198" alt="LBH IKA UII Jawa Barat, ke halaman depan"></a>
+  </div>
 </header>
 
-<main class="singkat">
+<main class="singkat" data-wadah-formulir>
   <div class="garis" aria-hidden="true"></div>
   <h1>Buku Tamu</h1>
-  <p data-siap hidden>Formulir buku tamu sedang dibuka. Bila tidak terbuka sendiri, tekan tombol di bawah.</p>
-  <p data-belum>Buku tamu digital sedang disiapkan. Sampaikan nama dan keperluan Anda kepada petugas, atau chat kami lewat WhatsApp.</p>
+  <p data-siap hidden>Formulir buku tamu sedang dibuka. Bila tidak terbuka otomatis, tekan tombol Isi Buku Tamu di bawah.</p>
+  <p data-belum>Buku tamu digital sedang disiapkan. Sampaikan nama dan keperluan Anda kepada petugas, atau hubungi kami lewat WhatsApp.</p>
+  <p class="keterangan muat" data-memuat role="status" aria-live="polite" hidden>Mengalihkan ke formulir buku tamu Google Form...</p>
+  <p class="keterangan galat" data-galat role="alert" hidden><strong>Tautan buku tamu mengalami gangguan:</strong> silakan sampaikan kehadiran Anda kepada petugas di meja penerima tamu atau lewat WhatsApp di bawah.</p>
   <div class="aksi">
     <a class="tombol" data-formulir="tamu" data-otomatis href="https://wa.me/6285181633291" hidden>Isi Buku Tamu</a>
     <a class="tombol sekunder" data-wa="Halo, saya tamu di sekretariat LBH IKA UII Jawa Barat." href="https://wa.me/6285181633291">Chat Petugas LBH</a>
@@ -28,6 +35,10 @@
 <footer class="gelap">
   <div class="dalam">
     <p>Sekretariat LBH IKA UII Jawa Barat, Jl.&nbsp;Karapitan No.&nbsp;108C, Bandung. Dilayani Senin sampai Jumat, pukul 09.00 sampai 16.00&nbsp;WIB.</p>
+    <ul class="nav-bawah">
+      <li><a href="/">Beranda</a></li>
+      <li><a href="/privasi/">Pelindungan Data Pribadi</a></li>
+    </ul>
   </div>
 </footer>
 <script src="/tujuan.js"></script>

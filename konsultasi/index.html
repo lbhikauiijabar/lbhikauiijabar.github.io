@@ -5,26 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Klinik Hukum: Ajukan Konsultasi | LBH IKA UII Jawa Barat</title>
 <meta name="description" content="Konsultasi hukum awal tanpa biaya, terbuka untuk siapa saja. Isi formulir atau chat LBH IKA UII Jawa Barat, Senin sampai Jumat pukul 09.00 sampai 16.00 WIB.">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Klinik Hukum LBH IKA UII Jawa Barat">
-<meta property="og:description" content="Konsultasi hukum awal tanpa biaya, terbuka untuk siapa saja.">
-<meta property="og:image" content="https://lbhikauiijabar.github.io/aset/meja-konsultasi.jpg">
+<meta property="og:description" content="Konsultasi hukum awal tanpa biaya, terbuka untuk siapa saja. Dilayani Senin sampai Jumat pukul 09.00 sampai 16.00 WIB.">
+<meta property="og:url" content="https://lbhikauiijabar.github.io/konsultasi/">
+<meta property="og:image" content="https://lbhikauiijabar.github.io/aset/og-lbh-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="theme-color" content="#091E4A">
 <link rel="icon" href="/aset/ikon.png">
 <link rel="stylesheet" href="/aset/gaya.css">
 </head>
 <body>
+<a class="lompat" href="#utama">Langsung ke isi utama</a>
 <header class="kop">
-  <a href="/"><img src="/aset/logo.png" width="660" height="198" alt="LBH IKA UII Jawa Barat, ke halaman depan"></a>
+  <div class="kop-dalam">
+    <a class="kop-logo" href="/"><img src="/aset/logo.png" width="660" height="198" alt="LBH IKA UII Jawa Barat, ke halaman depan"></a>
+    <nav class="nav-utama" aria-label="Navigasi utama">
+      <a href="/">Beranda</a>
+      <a href="/konsultasi/" aria-current="page">Konsultasi</a>
+      <a href="/kerja-sama/">Kerja Sama</a>
+      <a href="/privasi/">Privasi</a>
+    </nav>
+  </div>
 </header>
 
-<main>
+<main id="utama">
   <section class="pembuka gelap">
     <figure class="foto"><img src="/aset/meja-konsultasi.jpg" width="1200" height="720" fetchpriority="high" alt="Dua orang duduk berhadapan di meja kayu, salah satunya mencatat di buku kecil."></figure>
-    <div class="bidang">
+    <div class="bidang" data-wadah-formulir>
       <div class="garis" aria-hidden="true"></div>
       <h1>Klinik Hukum</h1>
-      <p class="janji">Konsultasi hukum awal tanpa biaya, terbuka untuk siapa saja.</p>
-      <p class="keterangan" data-belum>Formulir daring sedang disiapkan. Untuk sementara, sampaikan masalah Anda lewat WhatsApp.</p>
+      <p class="janji">Konsultasi hukum awal tanpa biaya (Rp 0), terbuka untuk siapa saja.</p>
+      <p class="keterangan" data-belum>Formulir daring sedang disiapkan. Untuk sementara, sampaikan pokok masalah Anda lewat WhatsApp di bawah.</p>
+      <p class="keterangan muat" data-memuat role="status" aria-live="polite" hidden>Membuka formulir konsultasi resmi Google Form...</p>
+      <p class="keterangan galat" data-galat role="alert" hidden><strong>Tautan formulir mengalami gangguan:</strong> formulir belum dapat dibuka saat ini. Silakan hubungi petugas langsung melalui tombol Chat WhatsApp LBH.</p>
       <div class="aksi">
         <a class="tombol" data-formulir="konsultasi" href="https://wa.me/6285181633291" hidden>Isi Formulir Konsultasi</a>
         <a class="tombol sekunder" data-wa="Halo LBH IKA UII Jawa Barat, saya ingin berkonsultasi." href="https://wa.me/6285181633291">Chat WhatsApp LBH</a>
@@ -36,23 +51,27 @@
   <div class="isi">
     <section class="rapat">
       <h2>Setelah formulir dikirim</h2>
-      <p>Petugas membaca permohonan Anda, lalu menghubungi lewat WhatsApp pada jam layanan untuk menyepakati jadwal. Konsultasi bisa tatap muka di sekretariat, lewat telepon, atau lewat chat.</p>
-      <p>Bila setelah konsultasi Anda perlu didampingi lebih jauh, cara dan syaratnya dibicarakan bersama. Mengisi formulir belum membentuk hubungan advokat dan klien.</p>
+      <ol class="tahapan">
+        <li><strong>Permohonan tercatat.</strong> Petugas membaca ringkasan masalah dan memeriksa apakah ada tenggat mendesak dalam 7 hari ke depan.</li>
+        <li><strong>Konfirmasi jadwal lewat WhatsApp.</strong> Petugas menghubungi nomor WhatsApp Anda pada jam layanan untuk menyepakati sesi tatap muka di sekretariat, telepon, atau chat.</li>
+        <li><strong>Pemeriksaan benturan kepentingan.</strong> Petugas menanyakan nama pihak terkait sebelum konsultasi dimulai untuk memastikan LBH tidak sedang atau pernah menangani pihak lawan.</li>
+        <li><strong>Konsultasi hukum awal tanpa biaya.</strong> Mengisi formulir maupun mengikuti konsultasi awal belum membentuk hubungan hukum advokat dan klien. Tindak lanjut di luar konsultasi awal hanya dilakukan berdasarkan kesepakatan terpisah.</li>
+      </ol>
     </section>
 
     <section class="rapat">
-      <h2>Siapkan sebelum konsultasi</h2>
+      <h2>Siapkan sebelum sesi konsultasi</h2>
       <ul>
-        <li>Surat, perjanjian, nota, atau bukti transfer yang berkaitan.</li>
-        <li>Catatan urutan kejadian beserta tanggalnya.</li>
-        <li>Surat panggilan atau surat lain yang punya batas waktu.</li>
+        <li>Surat, perjanjian, nota, tangkapan layar percakapan, atau bukti transaksi yang berkaitan.</li>
+        <li>Catatan urutan kejadian secara berurutan beserta tanggalnya.</li>
+        <li>Surat panggilan, teguran, atau dokumen lain yang memiliki batas waktu jawaban.</li>
       </ul>
-      <p>Simpan dulu berkasnya. Jangan mengirim foto KTP atau bukti sebelum diminta petugas.</p>
+      <p>Simpan berkas Anda terlebih dahulu. Jangan mengirim foto KTP, NIK, atau dokumen bukti sebelum diminta petugas.</p>
     </section>
 
-    <section class="darurat">
-      <h2>Sedang dalam bahaya?</h2>
-      <p>Jangan menunggu balasan kami.</p>
+    <section class="darurat" aria-labelledby="judul-darurat-konsultasi">
+      <h2 id="judul-darurat-konsultasi">Sedang dalam bahaya?</h2>
+      <p>Jangan menunggu balasan formulir kami.</p>
       <ul>
         <li>Polisi<br><a href="tel:110">Telepon 110</a></li>
         <li>Kekerasan terhadap perempuan atau anak<br><a href="tel:129">Telepon SAPA 129</a><br><a href="https://wa.me/628111129129">WhatsApp 08111-129-129</a></li>
@@ -60,29 +79,47 @@
     </section>
   </div>
 
-  <section class="data" id="data">
-    <div class="isi">
-      <h2>Data yang kami minta dan alasannya</h2>
-      <dl>
-        <dt>Dasar</dt>
-        <dd>Persetujuan Anda di formulir, sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</dd>
-        <dt>Tujuan</dt>
-        <dd>Menilai permohonan, menghubungi Anda, menjadwalkan konsultasi, dan mencatat layanan LBH.</dd>
-        <dt>Data</dt>
-        <dd>Nama, nomor WhatsApp, kota atau kabupaten, dan ringkasan masalah. NIK, foto KTP, dan bukti tidak diminta di formulir.</dd>
-        <dt>Penyimpanan</dt>
-        <dd>Di Google Drive LBH dan hanya dibuka petugas LBH. Data dipakai dan disimpan paling lama 12 bulan setelah urusan Anda selesai, lalu dihapus.</dd>
-        <dt>Hak Anda</dt>
-        <dd>Meminta salinan, memperbaiki, atau menghapus data, dan menarik persetujuan kapan saja lewat <a href="mailto:lbhikauiijabar@gmail.com">lbhikauiijabar@gmail.com</a> atau WhatsApp LBH. Halaman ini tidak memasang pelacak pengunjung.</dd>
-      </dl>
+  <section class="pita-gading" id="data">
+    <div class="isi satu-kolom rincian-data">
+      <div>
+        <h2>Ringkasan pelindungan data Anda</h2>
+        <dl>
+          <dt>Dasar hukum</dt>
+          <dd>Persetujuan Anda di formulir, sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</dd>
+          <dt>Tujuan</dt>
+          <dd>Menilai permohonan, menghubungi Anda, menjadwalkan konsultasi, dan mencatat layanan internal LBH.</dd>
+          <dt>Data yang diminta</dt>
+          <dd>Nama, nomor WhatsApp, kota atau kabupaten, dan ringkasan masalah. NIK, foto KTP, dan bukti perkara tidak diminta di formulir awal.</dd>
+          <dt>Masa simpan</dt>
+          <dd>Disimpan di Google Drive resmi LBH dan hanya diakses petugas LBH, paling lama 12 bulan setelah urusan Anda selesai, lalu dihapus.</dd>
+          <dt>Hak subjek data</dt>
+          <dd>Anda berhak meminta salinan, perbaikan, penghapusan data, atau menarik persetujuan kapan saja lewat <a href="mailto:lbhikauiijabar@gmail.com">lbhikauiijabar@gmail.com</a> atau WhatsApp LBH. Rincian lengkap tersedia di halaman <a href="/privasi/">Pemberitahuan Pelindungan Data Pribadi</a>.</dd>
+        </dl>
+      </div>
+
+      <div style="margin-top: 16px;">
+        <h2>Ingin datang langsung ke sekretariat?</h2>
+        <p>Sekretariat berada di Jl. Karapitan No. 108C, Kec. Lengkong, Kota Bandung (Senin sampai Jumat, pukul 09.00 sampai 16.00 WIB). Mohon jadwalkan kedatangan lewat formulir atau WhatsApp terlebih dahulu agar petugas siap menerima Anda.</p>
+        <div class="aksi">
+          <a class="tombol sekunder" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Karapitan+No.+108C+Lengkong+Bandung">Buka Lokasi di Google Maps</a>
+          <a class="tombol sekunder" href="/privasi/">Baca Pemberitahuan Data Lengkap</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="gelap">
   <div class="dalam">
-    <p>Sekretariat LBH IKA UII Jawa Barat<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Karapitan+No.+108C+Lengkong+Bandung">Jl. Karapitan No. 108C, Kec. Lengkong, Kota Bandung</a></p>
-    <p class="kredit">Foto: Alejandro Escamilla / <a href="https://commons.wikimedia.org/wiki/File:Two_people_meeting_with_iphone_and_ipad_(Unsplash).jpg">Wikimedia Commons</a> (CC0)</p>
+    <div>
+      <p>Sekretariat LBH IKA UII Jawa Barat, Jl. Karapitan No. 108C, Kec. Lengkong, Kota Bandung.</p>
+      <p class="kredit">Foto: Alejandro Escamilla / <a href="https://commons.wikimedia.org/wiki/File:Two_people_meeting_with_iphone_and_ipad_(Unsplash).jpg">Wikimedia Commons</a> (CC0)</p>
+    </div>
+    <ul class="nav-bawah">
+      <li><a href="/">Beranda</a></li>
+      <li><a href="/kerja-sama/">Kerja Sama dan Penyuluhan</a></li>
+      <li><a href="/privasi/">Pelindungan Data Pribadi</a></li>
+    </ul>
   </div>
 </footer>
 <script src="/tujuan.js"></script>
