@@ -1,7 +1,7 @@
 // SATU-SATUNYA berkas yang perlu diubah bila tujuan QR berganti. QR yang sudah dicetak tetap berlaku.
 // Tempel "Tautan pengisian" dari Apps Script (berakhiran /viewform), bukan tautan halaman edit formulir.
 window.LBH_TUJUAN = {
-  konsultasi: '',
-  tamu: '',
+  konsultasi: 'https://docs.google.com/forms/d/e/1FAIpQLSciSf08fl-0IXBvGLJN5xLGQkYJbOiTGbwOjS9NtV37r0ifuA/viewform',
+  tamu: 'https://docs.google.com/forms/d/e/1FAIpQLSe593c-6ZP4m7yf1AdggO-cw-JWba5G01ThdiHWJ79XQitTZw/viewform',
   whatsapp: '6285181633291'
 };
